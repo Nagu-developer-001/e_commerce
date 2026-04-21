@@ -56,7 +56,7 @@ const products = [
     name: "Floral Maxi Skirt",
     price: 79.99,
     category: "Women",
-    image: "https://images.unsplash.com/photo-1583496661160-f7b0f4b8e2d1?w=400&h=500&fit=crop",
+    image: "https://i5.walmartimages.com/seo/Women-s-Boho-Floral-Print-Maxi-Skirt-Elastic-High-Waist-Tiered-Skirt-Summer-Ruched-A-Line-Flowy-Beach-Long-Skirt_7ba32ff2-5572-4224-ac4b-07534c7ccc5e.aaf82ac7b617c54f6d2d84f1f3d602a9.jpeg",
     description: "Vibrant floral print maxi skirt with an elastic waistband for comfort."
   },
   {
